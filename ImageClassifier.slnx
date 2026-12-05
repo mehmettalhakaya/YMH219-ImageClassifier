@@ -1,1 +1,4 @@
-<Solution><Project Path="ImageClassifier.csproj" Id="2838e72c-2341-4388-becc-9bfbd3927f92" /></Solution>
+<Solution>
+  <Project Path="ImageClassifier.csproj" Id="2838e72c-2341-4388-becc-9bfbd3927f92" />
+  <Project Path="Tools/TrainingTool/TrainingTool.csproj" Id="e8211645-a598-4c08-a45d-af81b5c7ef18" />
+</Solution>
