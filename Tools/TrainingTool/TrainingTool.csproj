@@ -13,9 +13,14 @@
     <OutputPath>bin\$(Configuration)\</OutputPath>
   </PropertyGroup>
   <ItemGroup><Reference Include="System" /><Reference Include="System.Core" /><Reference Include="System.Drawing" /></ItemGroup>
+  <ItemGroup><PackageReference Include="Microsoft.ML" Version="4.0.3" /></ItemGroup>
   <ItemGroup>
     <Compile Include="Program.cs" /><Compile Include="DatasetBuilder.cs" />
+    <Compile Include="ModelTrainer.cs" />
+    <Compile Include="Verification.cs" />
     <Compile Include="..\..\Core\ImageFeatures.cs"><Link>Core\ImageFeatures.cs</Link></Compile>
+    <Compile Include="..\..\Core\ModelData.cs"><Link>Core\ModelData.cs</Link></Compile>
+    <Compile Include="..\..\Core\ClassifierService.cs"><Link>Core\ClassifierService.cs</Link></Compile>
     <None Include="App.config" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

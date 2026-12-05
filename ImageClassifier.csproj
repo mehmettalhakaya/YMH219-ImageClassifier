@@ -24,8 +24,14 @@
     <Reference Include="System.Drawing" /><Reference Include="System.Windows.Forms" />
   </ItemGroup>
   <ItemGroup>
+    <PackageReference Include="Microsoft.ML" Version="4.0.3" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Models\shape-classifier.zip"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
     <Compile Include="Program.cs" />
     <Compile Include="Core\ImageFeatures.cs" />
+    <Compile Include="Core\ModelData.cs" />
+    <Compile Include="Core\ClassifierService.cs" />
     <Compile Include="Form1.cs"><SubType>Form</SubType></Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
     <None Include="App.config" />
