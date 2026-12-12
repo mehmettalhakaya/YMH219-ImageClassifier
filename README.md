@@ -131,5 +131,3 @@ Akış: **dosya → önizleme → 32×32 piksel özellikleri → eğitilmiş ML.
 - Alternatif modelin `Pixels` girdisi 1024 `float`, sınıfları Daire/Kare/Üçgen ve çıktıları uygulamadaki sözleşmeyle uyumlu olmalıdır.
 - Eğitim komut satırı aracındadır. Form içinde eğitim ve toplu klasör tahmini bulunmaz.
 - Farklı bir fiziksel bilgisayardaki çalıştırma denemesi ayrıca yapılmalıdır. Bu depodaki kayıtlar yerel geliştirme ve test ortamını gösterir.
-
-Geliştirme aşamaları [commit geçmişinde](https://github.com/mehmettalhakaya/YMH219-ImageClassifier/commits/main/) sırayla tutulur. Classroom teslimi için [GitHub profil bağlantısı](https://github.com/mehmettalhakaya) kullanılabilir.
